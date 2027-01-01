@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { BlogPostBody } from "@/components/BlogPostBody";
+import { DailyReportBody } from "@/components/DailyReportBody";
 import { getDailyReport, getDailySlugs } from "@/lib/daily";
 
 export const dynamic = "error";
@@ -25,7 +25,7 @@ export default async function DailyReportPage({ params }: Props) {
         ← Daily Reading
       </Link>
       <h1 className="mb-6 mt-3 text-2xl font-bold">{report.title}</h1>
-      <BlogPostBody content={report.content} />
+      <DailyReportBody content={report.content} />
     </article>
   );
 }

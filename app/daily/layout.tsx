@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
+import "katex/dist/katex.min.css";
+
 export const metadata: Metadata = {
   title: "Daily Reading",
   description: "Daily notes on Data and AI articles, papers and repositories.",
